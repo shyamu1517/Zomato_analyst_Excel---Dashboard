@@ -3,7 +3,7 @@ I developed a comprehensive project in Excel , creating multiple dashboards and 
 
 PROJECT OVERVIEW
 This project focuses on analyzing Zomato restaurant data to derive meaningful business insights related to restaurant distribution, customer services, ratings, cuisines, and city-wise performance. The goal was to transform raw data into interactive dashboards that support data-driven decision-making.
-     Objectives
+ Objectives:
 
 * Analyze the number of restaurants across countries and cities
 
