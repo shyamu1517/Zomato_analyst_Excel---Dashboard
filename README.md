@@ -157,5 +157,5 @@ This project demonstrates strong skills in data analysis, visualization, and bus
 
     * Ratings and cuisine-wise performance
 
-6. Use slicers and filters to interact with the dashboards and gain deeper insights.<img width="1775" height="725" alt="Screenshot 2026-01-25 181740" src="https://github.com/user-attachments/assets/6afb6be7-ad1c-43b6-8fc3-2b340016deef" />
+6. Use slicers and filters to interact with the dashboards and gain deeper insights.
 
